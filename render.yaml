@@ -1,0 +1,6 @@
+services:
+  - type: static
+    name: scaleup-media
+    runtime: static
+    buildCommand: echo "Build complete"
+    publishPath: .
