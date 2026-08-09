@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "title": "ScaleUp Media — Pubblicità Meta e TikTok per attività locali",
+    "description": "ScaleUp Media gestisce le tue campagne Meta e TikTok — strategia, creatività e ottimizzazione quotidiana — così la tua attività locale ottiene più clienti. Serviamo Europa, USA e Medio Oriente.",
+    "ogTitle": "ScaleUp Media — Trasforma la tua attività locale in un'attività in crescita",
+    "ogDescription": "Gestiamo le tue campagne Meta e TikTok, dalla strategia alla creatività fino all'ottimizzazione quotidiana. Serviamo Europa, USA e Medio Oriente."
+  },
+  "nav": {
+    "links": {
+      "services": "Servizi",
+      "howItWorks": "Come lavoriamo",
+      "pricing": "Prezzi",
+      "whyUs": "Perché noi",
+      "faq": "FAQ",
+      "contact": "Contatti"
+    },
+    "cta": "Prenota la tua chiamata strategica gratuita",
+    "menuLabel": "Apri il menu",
+    "closeLabel": "Chiudi il menu",
+    "languageLabel": "Scegli la lingua"
+  },
+  "hero": {
+    "badge": "Agenzia di pubblicità digitale",
+    "title1": "Più clienti.",
+    "title2": "Più prenotazioni.",
+    "title3": "Più vendite.",
+    "subtitle": "Costruiamo e gestiamo il tuo sistema completo di acquisizione clienti — strategia, pubblicità, creatività e ottimizzazione — così la tua attività ottiene risultati costanti senza un team di marketing.",
+    "ctaPrimary": "Prenota la tua chiamata strategica gratuita",
+    "ctaSecondary": "Scopri come funziona",
+    "trust": "Pubblicità professionale per attività senza team di marketing — serviamo Europa, USA e Medio Oriente",
+    "locations": "Serviamo Europa, USA e Medio Oriente"
+  },
+  "whyAds": {
+    "eyebrow": "Perché la pubblicità conta oggi",
+    "title": "I tuoi clienti sono online ogni giorno. Sei visibile dove guardano?",
+    "subtitle": "Molte attività locali perdono clienti a favore dei concorrenti semplicemente perché non vengono mai viste. La pubblicità a pagamento risolve il problema — subito e in modo misurabile.",
+    "items": [
+      {
+        "title": "Incontrali dove passano il tempo",
+        "text": "I tuoi clienti passano ore sui social ogni giorno. La pubblicità mette la tua attività proprio nel loro feed."
+      },
+      {
+        "title": "Il tuo budget raggiunge veri acquirenti",
+        "text": "Il targeting preciso fa sì che il tuo budget arrivi a persone realmente interessate a ciò che vendi."
+      },
+      {
+        "title": "Sappi esattamente quanto costa ogni cliente",
+        "text": "Ogni campagna ti mostra i numeri veri: quanto ti costa un cliente e quanto recuperi."
+      },
+      {
+        "title": "Non restare indietro rispetto ai concorrenti",
+        "text": "I tuoi concorrenti stanno già facendo pubblicità. Ogni giorno di attesa regala loro più clienti."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Il Sistema di Crescita",
+    "title": "Un sistema completo. Sei passi verso più clienti.",
+    "subtitle": "Non facciamo solo pubblicità. Gestiamo un sistema completo progettato per trasformare l'attenzione in clienti paganti.",
+    "note": "Il budget pubblicitario viene fatturato separatamente, direttamente alla piattaforma (Meta, Google, TikTok, ecc.) — la nostra quota copre strategia, gestione, creatività e ottimizzazione.",
+    "steps": [
+      {
+        "title": "Strategia",
+        "text": "Studiamo la tua attività, il tuo pubblico e i tuoi concorrenti, poi costruiamo un piano che funziona davvero."
+      },
+      {
+        "title": "Pubblicità",
+        "text": "Configuriamo e lanciamo le tue campagne su Meta, TikTok, Google e Snapchat — le piattaforme che usano i tuoi clienti."
+      },
+      {
+        "title": "Creatività",
+        "text": "Creiamo foto, video e testi pubblicitari che fermano lo scroll e fanno cliccare."
+      },
+      {
+        "title": "Ottimizzazione",
+        "text": "Seguiamo le tue campagne ogni giorno e le miglioriamo con dati reali — mai a caso."
+      },
+      {
+        "title": "Conversione",
+        "text": "Ci assicuriamo che i clic diventino clienti, con landing page e offerte pensate per vendere."
+      },
+      {
+        "title": "Reporting",
+        "text": "Ogni mese ricevi un report chiaro: cosa abbiamo speso, cosa abbiamo ottenuto e cosa viene dopo."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Come lavoriamo",
+    "title": "Un processo semplice, senza congetture",
+    "subtitle": "Dalla prima chiamata ai risultati in crescita — ecco esattamente cosa succede.",
+    "steps": [
+      {
+        "title": "Chiamata di consulenza gratuita",
+        "text": "Parliamo della tua attività, dei tuoi obiettivi e del tuo budget. Senza pressioni, senza termini tecnici."
+      },
+      {
+        "title": "Strategia pubblicitaria su misura",
+        "text": "Costruiamo un piano intorno al tuo pubblico, alla tua offerta e al tuo budget."
+      },
+      {
+        "title": "Lancio & monitoraggio quotidiano",
+        "text": "Configuriamo e lanciamo le tue campagne, poi le seguiamo ogni giorno."
+      },
+      {
+        "title": "Report mensili delle performance",
+        "text": "Ogni mese ricevi un report chiaro: cosa abbiamo speso, cosa abbiamo ottenuto e cosa viene dopo."
+      },
+      {
+        "title": "Ottimizzazione continua",
+        "text": "Continuiamo a testare e migliorare perché i risultati crescano mese dopo mese."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prezzi",
+    "title": "Prezzi semplici per le attività locali",
+    "subtitle": "Niente contratti lunghi, niente costi nascosti — un unico Sistema di Crescita che copre tutto ciò di cui hai bisogno.",
+    "note": "Il budget pubblicitario è separato e viene pagato direttamente alla piattaforma. Gestiamo un sistema — non promettiamo un numero fisso di clienti, lavoriamo per massimizzare ogni dollaro investito.",
+    "package": {
+      "name": "Sistema di Crescita ScaleUp Media",
+      "basePrice": 1200,
+      "pricePrefix": "Piani a partire da",
+      "priceUnit": "/anno",
+      "subtext": "Il prezzo finale dipende dalle tue esigenze pubblicitarie, dalle piattaforme e dall'ambito del lavoro — definiremo il piano giusto insieme in una chiamata strategica gratuita.",
+      "features": [
+        "Strategia e ricerca del pubblico",
+        "Gestione pubblicitaria — Meta, TikTok, Google e altro",
+        "Contenuti creativi — foto, video e testi pubblicitari",
+        "Monitoraggio e ottimizzazione quotidiani",
+        "Conversione — landing page e offerte che trasformano i clic in clienti",
+        "Report mensili delle performance chiari"
+      ],
+      "cta": "Prenota la tua chiamata strategica gratuita"
+    }
+  },
+  "founding": {
+    "eyebrow": "Programma Clienti Fondatori",
+    "title": "Stiamo selezionando un piccolo numero di clienti fondatori",
+    "text": "Al lancio apriremo un numero limitato di posti per attività locali. Come cliente fondatore ricevi il nostro Sistema di Crescita completo a una tariffa introduttiva ridotta per i primi mesi — in cambio del tuo feedback onesto e del permesso di condividere i tuoi risultati con altri imprenditori.",
+    "note": "Solo pochi posti — e una volta esauriti, sono esauriti.",
+    "cta": "Candidati come cliente fondatore"
+  },
+  "whyUs": {
+    "eyebrow": "Perché ScaleUp Media",
+    "title": "Lavoriamo come partner, non come un'agenzia anonima",
+    "subtitle": "Piccolo team, attenzione totale e risultati che possiamo dimostrare.",
+    "items": [
+      {
+        "title": "Gestione diretta e personale",
+        "text": "Parli direttamente con la persona che gestisce le tue campagne. Niente intermediari."
+      },
+      {
+        "title": "Trasparenza totale",
+        "text": "Vedi ogni euro, ogni campagna e ogni report. Niente nascosto, mai."
+      },
+      {
+        "title": "Esperienza su più piattaforme",
+        "text": "Gestiamo campagne Meta e TikTok per aziende in diversi paesi e settori."
+      },
+      {
+        "title": "Pensato per piccole attività locali",
+        "text": "Budget realistici, consigli onesti e piani che hanno senso per attività come la tua."
+      }
+    ]
+  },
+  "results": {
+    "eyebrow": "Risultati",
+    "title": "Attività che hanno scelto ScaleUp Media",
+    "subtitle": "Alcuni numeri del nostro lavoro — le vere testimonianze arrivano presto.",
+    "counters": [
+      {
+        "label": "campagne lanciate"
+      },
+      {
+        "label": "settori serviti"
+      },
+      {
+        "label": "paesi serviti"
+      }
+    ],
+    "cards": [
+      {
+        "quote": "Vera testimonianza in arrivo — questo spazio è riservato a uno dei nostri clienti soddisfatti.",
+        "name": "Nome del cliente",
+        "role": "Titolare dell'attività, Città"
+      },
+      {
+        "quote": "Vera testimonianza in arrivo — questo spazio è riservato a uno dei nostri clienti soddisfatti.",
+        "name": "Nome del cliente",
+        "role": "Titolare dell'attività, Città"
+      },
+      {
+        "quote": "Vera testimonianza in arrivo — questo spazio è riservato a uno dei nostri clienti soddisfatti.",
+        "name": "Nome del cliente",
+        "role": "Titolare dell'attività, Città"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Domande? Abbiamo le risposte.",
+    "subtitle": "Le cose che ci chiedono più spesso i titolari di attività.",
+    "questions": [
+      {
+        "q": "Devo sapere qualcosa sulla pubblicità per lavorare con voi?",
+        "a": "No — è proprio questo il punto. Ci occupiamo noi di strategia, configurazione, creatività e ottimizzazione. Tu gestisci la tua attività e leggi i report."
+      },
+      {
+        "q": "Cosa è incluso nella quota e cosa pago separatamente?",
+        "a": "La nostra quota copre gestione, strategia, creatività e report. Il budget pubblicitario viene pagato direttamente a Meta o TikTok — lo approvi tu e la piattaforma emette la fattura."
+      },
+      {
+        "q": "Quanto tempo passa prima di vedere risultati?",
+        "a": "La maggior parte delle campagne mostra dati significativi entro 2-3 settimane. Le vendite reali di solito si costruiscono in 1-2 mesi di test e ottimizzazione. Saremo onesti su cosa aspettarti fin dal primo giorno."
+      },
+      {
+        "q": "Lavorate con aziende di altri paesi?",
+        "a": "Sì. Serviamo clienti in Europa, USA e Medio Oriente. Tutto avviene online, quindi la tua posizione non conta."
+      },
+      {
+        "q": "Posso cancellare o mettere in pausa in qualsiasi momento?",
+        "a": "Sì. Nessun contratto a lungo termine. Metti in pausa o cancella quando vuoi — paghi solo il tempo in cui lavoriamo davvero."
+      },
+      {
+        "q": "Potete garantire un numero specifico di clienti?",
+        "a": "No — e chi lo promette non è onesto. I risultati dipendono dalla tua offerta, dal tuo mercato, dai tuoi prezzi e dalla velocità con cui rispondi. Ciò che garantiamo è un sistema completo gestito da professionisti, test e ottimizzazione costanti, e totale trasparenza su ogni dollaro speso."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contatti",
+    "title": "Parliamo della tua crescita",
+    "subtitle": "Prenota la tua chiamata strategica gratuita o scrivici — ti rispondiamo entro 24 ore con consigli onesti e senza impegno.",
+    "calendlyTitle": "Prenota la tua chiamata strategica gratuita",
+    "calendlySubtitle": "Scegli un orario che ti va bene — è gratis e senza impegno.",
+    "emailLabel": "Scrivici",
+    "phoneLabel": "Chiamaci",
+    "socialLabel": "Seguici",
+    "whatsapp": "Chatta su WhatsApp",
+    "email": "scaleupmedia.offcial@gmail.com",
+    "phone": "+213 778 60 51 68",
+    "whatsappNumber": "213778605168",
+    "whatsappMessage": "Ciao ScaleUp Media, vorrei una consulenza gratuita.",
+    "social": {
+      "facebook": "ScaleUp Media su Facebook",
+      "linkedin": "ScaleUp Media su LinkedIn"
+    },
+    "form": {
+      "heading": "Oppure scrivici",
+      "name": "Nome completo",
+      "business": "Nome dell'attività",
+      "email": "Indirizzo e-mail",
+      "phone": "Telefono (facoltativo)",
+      "location": "Paese / Città",
+      "message": "Raccontaci della tua attività e dei tuoi obiettivi...",
+      "submit": "Richiedi la mia consulenza gratuita",
+      "required": "Compila tutti i campi obbligatori.",
+      "emailInvalid": "Inserisci un indirizzo e-mail valido.",
+      "successTitle": "Messaggio inviato!",
+      "successText": "Grazie per averci contattato. Ti risponderemo entro 24 ore.",
+      "sendAnother": "Invia un altro messaggio",
+      "submitError": "Qualcosa è andato storto. Riprova o contattaci direttamente."
+    }
+  },
+  "footer": {
+    "tagline": "Un'agenzia di pubblicità digitale che aiuta le attività locali a crescere con gli annunci Meta e TikTok.",
+    "quickLinks": "Link rapidi",
+    "services": "Servizi",
+    "contact": "Contatti",
+    "rights": "© 2026 ScaleUp Media. Tutti i diritti riservati.",
+    "serving": "Serviamo clienti in Europa, USA e Medio Oriente"
+  },
+  "misc": {
+    "logoAlt": "Logo ScaleUp Media",
+    "scrollDown": "Scorri per esplorare",
+    "whatsappLabel": "Chatta con noi su WhatsApp",
+    "backToTop": "Torna su",
+    "skip": "Vai al contenuto principale"
+  }
+}

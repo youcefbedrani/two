@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "title": "ScaleUp Media — Meta- und TikTok-Werbung für lokale Unternehmen",
+    "description": "ScaleUp Media betreut Ihre Meta- und TikTok-Kampagnen — Strategie, Creatives und tägliche Optimierung — damit Ihr lokales Unternehmen mehr Kunden gewinnt. Wir betreuen Europa, die USA und den Nahen Osten.",
+    "ogTitle": "ScaleUp Media — Machen Sie aus Ihrem lokalen Geschäft ein wachsendes Unternehmen",
+    "ogDescription": "Wir betreuen Ihre Meta- und TikTok-Kampagnen von der Strategie über die Creatives bis zur täglichen Optimierung. Wir betreuen Europa, die USA und den Nahen Osten."
+  },
+  "nav": {
+    "links": {
+      "services": "Leistungen",
+      "howItWorks": "So arbeiten wir",
+      "pricing": "Preise",
+      "whyUs": "Warum wir",
+      "faq": "FAQ",
+      "contact": "Kontakt"
+    },
+    "cta": "Buchen Sie Ihr kostenloses Strategiegespräch",
+    "menuLabel": "Menü öffnen",
+    "closeLabel": "Menü schließen",
+    "languageLabel": "Sprache wählen"
+  },
+  "hero": {
+    "badge": "Digitalagentur für Werbung",
+    "title1": "Mehr Kunden.",
+    "title2": "Mehr Buchungen.",
+    "title3": "Mehr Umsatz.",
+    "subtitle": "Wir bauen und betreiben Ihr komplettes System zur Kundengewinnung — Strategie, Werbung, Creatives und Optimierung — damit Ihr Unternehmen ohne Marketing-Team konstante Ergebnisse erzielt.",
+    "ctaPrimary": "Buchen Sie Ihr kostenloses Strategiegespräch",
+    "ctaSecondary": "So funktioniert es",
+    "trust": "Professionelle Werbung für Unternehmen ohne Marketing-Team — wir betreuen Europa, USA & den Nahen Osten",
+    "locations": "Wir betreuen Europa, USA & den Nahen Osten"
+  },
+  "whyAds": {
+    "eyebrow": "Warum Werbung heute wichtig ist",
+    "title": "Ihre Kunden sind täglich online. Sind Sie dort sichtbar, wo sie hinschauen?",
+    "subtitle": "Die meisten lokalen Unternehmen verlieren Kunden an die Konkurrenz, nur weil sie nie gesehen werden. Bezahlte Werbung behebt das — schnell und messbar.",
+    "items": [
+      {
+        "title": "Treffen Sie Ihre Kunden dort, wo sie Zeit verbringen",
+        "text": "Ihre Kunden verbringen jeden Tag Stunden in sozialen Medien. Werbung platziert Ihr Unternehmen direkt in ihrem Feed."
+      },
+      {
+        "title": "Ihr Budget erreicht echte Käufer",
+        "text": "Präzises Targeting stellt sicher, dass Ihr Budget Menschen erreicht, die wirklich an Ihrem Angebot interessiert sind."
+      },
+      {
+        "title": "Wissen Sie genau, was jeder Kunde kostet",
+        "text": "Jede Kampagne zeigt Ihnen die echten Zahlen: was ein Kunde kostet und was Sie zurückbekommen."
+      },
+      {
+        "title": "Bleiben Sie nicht hinter der Konkurrenz zurück",
+        "text": "Ihre Wettbewerber werben bereits. Jeder Tag des Wartens schenkt ihnen mehr Ihrer Kunden."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Das Wachstumssystem",
+    "title": "Ein komplettes System. Sechs Schritte zu mehr Kunden.",
+    "subtitle": "Wir schalten nicht nur Anzeigen. Wir betreiben ein komplettes System, das Aufmerksamkeit in zahlende Kunden verwandelt.",
+    "note": "Das Werbebudget wird separat direkt an die Plattform abgerechnet (Meta, Google, TikTok usw.) — unser Honorar deckt Strategie, Verwaltung, Creatives und Optimierung ab.",
+    "steps": [
+      {
+        "title": "Strategie",
+        "text": "Wir analysieren Ihr Unternehmen, Ihre Zielgruppe und Ihre Konkurrenz und bauen dann einen Plan, der wirklich funktioniert."
+      },
+      {
+        "title": "Werbung",
+        "text": "Wir richten Ihre Kampagnen ein und starten sie auf Meta, TikTok, Google und Snapchat — den Plattformen, die Ihre Kunden nutzen."
+      },
+      {
+        "title": "Creatives",
+        "text": "Wir gestalten Fotos, Videos und Werbetexte, die das Scrollen stoppen und Klicks bringen."
+      },
+      {
+        "title": "Optimierung",
+        "text": "Wir beobachten Ihre Kampagnen täglich und verbessern sie auf Basis echter Daten — nie nach Gefühl."
+      },
+      {
+        "title": "Conversion",
+        "text": "Wir stellen sicher, dass Klicks zu Kunden werden — mit Landingpages und Angeboten, die verkaufen sollen."
+      },
+      {
+        "title": "Reporting",
+        "text": "Jeden Monat erhalten Sie einen klaren Bericht: was wir ausgegeben haben, was dabei herauskam und was als Nächstes kommt."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "So arbeiten wir",
+    "title": "Ein einfacher Prozess, ganz ohne Rätselraten",
+    "subtitle": "Vom ersten Anruf bis zu wachsenden Ergebnissen — so läuft es genau ab.",
+    "steps": [
+      {
+        "title": "Kostenloses Beratungsgespräch",
+        "text": "Wir sprechen über Ihr Unternehmen, Ihre Ziele und Ihr Budget. Ohne Druck, ohne Fachjargon."
+      },
+      {
+        "title": "Maßgeschneiderte Werbestrategie",
+        "text": "Wir bauen einen Plan rund um Ihre Zielgruppe, Ihr Angebot und Ihr Budget."
+      },
+      {
+        "title": "Start & tägliche Überwachung",
+        "text": "Wir richten Ihre Kampagnen ein, starten sie und beobachten sie jeden Tag."
+      },
+      {
+        "title": "Monatliche Leistungsberichte",
+        "text": "Jeden Monat erhalten Sie einen klaren Bericht: was wir ausgegeben haben, was dabei herauskam und was als Nächstes kommt."
+      },
+      {
+        "title": "Kontinuierliche Optimierung",
+        "text": "Wir testen und verbessern weiter, damit Ihre Ergebnisse Monat für Monat besser werden."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Preise",
+    "title": "Einfache Preise für lokale Unternehmen",
+    "subtitle": "Keine langen Verträge, keine versteckten Gebühren — ein Wachstumssystem, das alles abdeckt, was Sie brauchen.",
+    "note": "Das Werbebudget ist separat und wird direkt an die Plattform gezahlt. Wir verwalten ein System — wir versprechen keine feste Anzahl von Kunden, sondern arbeiten daran, jeden investierten Dollar zu maximieren.",
+    "package": {
+      "name": "Wachstumssystem von ScaleUp Media",
+      "basePrice": 1200,
+      "pricePrefix": "Pläne ab",
+      "priceUnit": "/Jahr",
+      "subtext": "Der Endpreis hängt von Ihrem Werbebedarf, den Plattformen und dem Arbeitsumfang ab — in einem kostenlosen Strategiegespräch finden wir gemeinsam den richtigen Plan.",
+      "features": [
+        "Strategie & Zielgruppenrecherche",
+        "Werbeverwaltung — Meta, TikTok, Google & mehr",
+        "Creative-Inhalte — Fotos, Videos & Werbetexte",
+        "Tägliche Überwachung & Optimierung",
+        "Conversion — Landingpages & Angebote, die Klicks in Kunden verwandeln",
+        "Klare monatliche Leistungsberichte"
+      ],
+      "cta": "Buchen Sie Ihr kostenloses Strategiegespräch"
+    }
+  },
+  "founding": {
+    "eyebrow": "Gründungskunden-Programm",
+    "title": "Wir wählen eine kleine Anzahl von Gründungskunden aus",
+    "text": "Zum Start öffnen wir eine begrenzte Anzahl von Plätzen für lokale Unternehmen. Als Gründungskunde erhalten Sie unser komplettes Wachstumssystem zu einem reduzierten Einführungspreis für Ihre ersten Monate — im Austausch für Ihr ehrliches Feedback und die Erlaubnis, Ihre Ergebnisse mit anderen Unternehmern zu teilen.",
+    "note": "Nur wenige Plätze — und wenn sie weg sind, sind sie weg.",
+    "cta": "Als Gründungskunde bewerben"
+  },
+  "whyUs": {
+    "eyebrow": "Warum ScaleUp Media",
+    "title": "Wir arbeiten wie Partner, nicht wie eine anonyme Agentur",
+    "subtitle": "Kleines Team, volle Aufmerksamkeit und Ergebnisse, die wir belegen können.",
+    "items": [
+      {
+        "title": "Direkte persönliche Betreuung",
+        "text": "Sie sprechen direkt mit der Person, die Ihre Kampagnen betreut. Keine Zwischenhändler."
+      },
+      {
+        "title": "Volle Transparenz",
+        "text": "Sie sehen jeden Euro, jede Kampagne und jeden Bericht. Nichts wird je versteckt."
+      },
+      {
+        "title": "Plattformübergreifende Erfahrung",
+        "text": "Wir betreuen Meta- und TikTok-Kampagnen für Unternehmen in mehreren Ländern und Branchen."
+      },
+      {
+        "title": "Gemacht für kleine & lokale Unternehmen",
+        "text": "Realistische Budgets, ehrliche Beratung und Pläne, die für lokale Unternehmen Sinn ergeben."
+      }
+    ]
+  },
+  "results": {
+    "eyebrow": "Ergebnisse",
+    "title": "Unternehmen, die sich für ScaleUp Media entschieden haben",
+    "subtitle": "Ein paar Zahlen aus unserer Arbeit — echte Testimonials folgen bald.",
+    "counters": [
+      {
+        "label": "gestartete Kampagnen"
+      },
+      {
+        "label": "betreute Branchen"
+      },
+      {
+        "label": "betreute Länder"
+      }
+    ],
+    "cards": [
+      {
+        "quote": "Echtes Testimonial folgt — dieser Platz ist für einen unserer zufriedenen Kunden reserviert.",
+        "name": "Kundenname",
+        "role": "Unternehmensinhaber, Stadt"
+      },
+      {
+        "quote": "Echtes Testimonial folgt — dieser Platz ist für einen unserer zufriedenen Kunden reserviert.",
+        "name": "Kundenname",
+        "role": "Unternehmensinhaber, Stadt"
+      },
+      {
+        "quote": "Echtes Testimonial folgt — dieser Platz ist für einen unserer zufriedenen Kunden reserviert.",
+        "name": "Kundenname",
+        "role": "Unternehmensinhaber, Stadt"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Fragen? Wir haben Antworten.",
+    "subtitle": "Das fragen uns Unternehmer am häufigsten.",
+    "questions": [
+      {
+        "q": "Muss ich etwas über Werbung wissen, um mit Ihnen zu arbeiten?",
+        "a": "Nein — genau das ist der Punkt. Wir übernehmen Strategie, Einrichtung, Creatives und Optimierung. Sie führen Ihr Geschäft und lesen die Berichte."
+      },
+      {
+        "q": "Was ist im Honorar enthalten und was zahle ich separat?",
+        "a": "Unser Honorar deckt Verwaltung, Strategie, Creatives und Berichte ab. Das Werbebudget selbst zahlen Sie direkt an Meta oder TikTok — Sie geben es frei und die Plattform stellt die Rechnung."
+      },
+      {
+        "q": "Wie lange dauert es, bis ich Ergebnisse sehe?",
+        "a": "Die meisten Kampagnen liefern innerhalb von 2–3 Wochen aussagekräftige Daten. Echte Umsätze entstehen meist innerhalb von 1–2 Monaten durch Tests und Optimierung. Wir sind von Anfang an ehrlich, was Sie erwarten können."
+      },
+      {
+        "q": "Arbeiten Sie mit Unternehmen aus anderen Ländern?",
+        "a": "Ja. Wir betreuen Kunden in Europa, den USA und dem Nahen Osten. Alles läuft online, Ihr Standort spielt also keine Rolle."
+      },
+      {
+        "q": "Kann ich jederzeit kündigen oder pausieren?",
+        "a": "Ja. Keine langfristigen Verträge. Pausieren oder kündigen Sie jederzeit — Sie zahlen nur für die Zeit, in der wir tatsächlich arbeiten."
+      },
+      {
+        "q": "Können Sie eine bestimmte Anzahl an Kunden garantieren?",
+        "a": "Nein — und wer das verspricht, ist nicht ehrlich. Ergebnisse hängen von Ihrem Angebot, Ihrem Markt, Ihren Preisen und Ihrer Reaktionszeit ab. Was wir garantieren, ist ein komplettes System, das von Profis betrieben wird, ständiges Testen und Optimieren sowie volle Transparenz bei jedem ausgegebenen Dollar."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Sprechen wir über Ihr Wachstum",
+    "subtitle": "Buchen Sie Ihr kostenloses Strategiegespräch oder schreiben Sie uns — wir antworten innerhalb von 24 Stunden mit ehrlicher, unverbindlicher Beratung.",
+    "calendlyTitle": "Buchen Sie Ihr kostenloses Strategiegespräch",
+    "calendlySubtitle": "Wählen Sie einen Termin, der passt — kostenlos und unverbindlich.",
+    "emailLabel": "Schreiben Sie uns",
+    "phoneLabel": "Rufen Sie uns an",
+    "socialLabel": "Folgen Sie uns",
+    "whatsapp": "Per WhatsApp chatten",
+    "email": "scaleupmedia.offcial@gmail.com",
+    "phone": "+213 778 60 51 68",
+    "whatsappNumber": "213778605168",
+    "whatsappMessage": "Hallo ScaleUp Media, ich hätte gerne eine kostenlose Beratung.",
+    "social": {
+      "facebook": "ScaleUp Media auf Facebook",
+      "linkedin": "ScaleUp Media auf LinkedIn"
+    },
+    "form": {
+      "heading": "Oder schreiben Sie uns",
+      "name": "Vollständiger Name",
+      "business": "Unternehmensname",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefon (optional)",
+      "location": "Land / Stadt",
+      "message": "Erzählen Sie uns von Ihrem Unternehmen und Ihren Zielen...",
+      "submit": "Kostenlose Beratung anfordern",
+      "required": "Bitte füllen Sie alle Pflichtfelder aus.",
+      "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "successTitle": "Nachricht gesendet!",
+      "successText": "Vielen Dank für Ihre Nachricht. Wir antworten innerhalb von 24 Stunden.",
+      "sendAnother": "Weitere Nachricht senden",
+      "submitError": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder kontaktieren Sie uns direkt."
+    }
+  },
+  "footer": {
+    "tagline": "Eine Digitalagentur für Werbung, die lokalen Unternehmen hilft, mit Meta- und TikTok-Anzeigen zu wachsen.",
+    "quickLinks": "Schnelllinks",
+    "services": "Leistungen",
+    "contact": "Kontakt",
+    "rights": "© 2026 ScaleUp Media. Alle Rechte vorbehalten.",
+    "serving": "Wir betreuen Kunden in Europa, USA und dem Nahen Osten"
+  },
+  "misc": {
+    "logoAlt": "ScaleUp Media Logo",
+    "scrollDown": "Nach unten scrollen",
+    "whatsappLabel": "Chatten Sie mit uns auf WhatsApp",
+    "backToTop": "Zurück nach oben",
+    "skip": "Zum Hauptinhalt springen"
+  }
+}

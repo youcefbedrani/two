@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" fill="none">
+  <!-- Growth arrow / upward line icon (green) -->
+  <g>
+    <path d="M196 220 C 252 196, 280 150, 348 122" stroke="#16A34A" stroke-width="16" stroke-linecap="round" fill="none"/>
+    <path d="M330 106 L 372 106 L 372 148 Z" fill="#16A34A"/>
+  </g>
+  <!-- Wordmark: "ScaleUp" in bold green -->
+  <text x="300" y="286" text-anchor="middle" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="64" font-weight="800" fill="#15803D">ScaleUp</text>
+  <!-- Wordmark: "Media" in black, letter-spaced -->
+  <text x="300" y="330" text-anchor="middle" font-family="Manrope, Arial, Helvetica, sans-serif" font-size="26" font-weight="600" letter-spacing="14" fill="#111111">MEDIA</text>
+</svg>

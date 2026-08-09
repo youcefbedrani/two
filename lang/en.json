@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "title": "ScaleUp Media — Meta & TikTok Ads Management for Local Businesses",
+    "description": "ScaleUp Media manages your Meta and TikTok ad campaigns — strategy, creative and daily optimization — so your local business gets more customers. Serving Europe, the US & the Middle East.",
+    "ogTitle": "ScaleUp Media — Turn Your Local Business Into a Growing Business",
+    "ogDescription": "We manage your Meta and TikTok ad campaigns from strategy to creative to daily optimization. Serving Europe, the US & the Middle East."
+  },
+  "nav": {
+    "links": {
+      "services": "Services",
+      "howItWorks": "How It Works",
+      "pricing": "Pricing",
+      "whyUs": "Why Us",
+      "faq": "FAQ",
+      "contact": "Contact"
+    },
+    "cta": "Book Your Free Strategy Call",
+    "menuLabel": "Open menu",
+    "closeLabel": "Close menu",
+    "languageLabel": "Choose language"
+  },
+  "hero": {
+    "badge": "Digital Advertising Agency",
+    "title1": "More Customers.",
+    "title2": "More Bookings.",
+    "title3": "More Sales.",
+    "subtitle": "We build and run your complete customer-acquisition system — strategy, advertising, creative and optimization — so your business gets consistent results without a marketing team.",
+    "ctaPrimary": "Book Your Free Strategy Call",
+    "ctaSecondary": "See How It Works",
+    "trust": "Professional advertising for businesses that don't have a marketing team — serving Europe, US & Middle East",
+    "locations": "Serving Europe, US & Middle East"
+  },
+  "whyAds": {
+    "eyebrow": "Why Advertising Matters Today",
+    "title": "Your customers are online every day. Are you visible where they look?",
+    "subtitle": "Most local businesses lose customers to competitors simply because they are never seen. Paid advertising fixes that — fast and measurably.",
+    "items": [
+      {
+        "title": "Meet them where they spend time",
+        "text": "Your customers spend hours on social media every day. Advertising puts your business right in their feed."
+      },
+      {
+        "title": "Your budget reaches real buyers",
+        "text": "Precise targeting means your budget reaches people who are actually interested in what you sell."
+      },
+      {
+        "title": "Know exactly what each customer costs",
+        "text": "Every campaign shows you the real numbers: what a customer costs you and what you earn back."
+      },
+      {
+        "title": "Don't fall behind your competitors",
+        "text": "Your competitors are already advertising. Every day you wait, they take more of your customers."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "The Growth System",
+    "title": "One complete system. Six steps to more customers.",
+    "subtitle": "We don't just run ads. We manage a complete system designed to turn attention into paying customers.",
+    "note": "Ad spend budget is billed separately, direct to the platform (Meta, Google, TikTok, etc.) — our fee covers strategy, management, creative, and optimization.",
+    "steps": [
+      {
+        "title": "Strategy",
+        "text": "We study your business, your audience and your competitors, then build a plan that actually works."
+      },
+      {
+        "title": "Advertising",
+        "text": "We set up and run your campaigns on Meta, TikTok, Google and Snapchat — the platforms your customers use."
+      },
+      {
+        "title": "Creative",
+        "text": "We design photos, videos and ad copy that stop the scroll and get people to click."
+      },
+      {
+        "title": "Optimization",
+        "text": "We watch your campaigns every day and improve them based on real data — never guesswork."
+      },
+      {
+        "title": "Conversion",
+        "text": "We make sure clicks turn into customers, with landing pages and offers designed to sell."
+      },
+      {
+        "title": "Reporting",
+        "text": "Every month you get a clear report: what we spent, what we got, and what's next."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "How We Work",
+    "title": "A simple process with zero guesswork",
+    "subtitle": "From the first call to growing results — here's exactly what happens.",
+    "steps": [
+      {
+        "title": "Free consultation call",
+        "text": "We talk about your business, your goals and your budget. No pressure, no jargon."
+      },
+      {
+        "title": "Custom ad strategy",
+        "text": "We build a plan around your audience, your offer and your budget."
+      },
+      {
+        "title": "Launch & daily monitoring",
+        "text": "We set up and launch your campaigns, then watch them every day."
+      },
+      {
+        "title": "Monthly performance reports",
+        "text": "Every month you get a clear report: what we spent, what we got, and what's next."
+      },
+      {
+        "title": "Continuous optimization",
+        "text": "We keep testing and improving so your results get better month after month."
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Simple pricing for local businesses",
+    "subtitle": "No long contracts, no hidden fees — one Growth System that covers everything you need.",
+    "note": "Ad spend budget is separate and paid directly to the ad platform. We manage a system — we don't promise a fixed number of customers, we work to maximize every dollar you invest.",
+    "package": {
+      "name": "ScaleUp Media Growth System",
+      "basePrice": 1200,
+      "pricePrefix": "Plans starting from",
+      "priceUnit": "/year",
+      "subtext": "Final pricing depends on your advertising needs, platforms, and scope of work — we'll define the right plan together on a free strategy call.",
+      "features": [
+        "Strategy & audience research",
+        "Advertising management — Meta, TikTok, Google & more",
+        "Creative content — photos, videos & ad copy",
+        "Daily monitoring & optimization",
+        "Conversion — landing pages & offers that turn clicks into customers",
+        "Clear monthly performance reports"
+      ],
+      "cta": "Book Your Free Strategy Call"
+    }
+  },
+  "founding": {
+    "eyebrow": "Founding Client Program",
+    "title": "We're selecting a small number of founding clients",
+    "text": "Launching soon, we're opening a limited number of spots for local businesses. As a founding client you get our complete Growth System at a reduced introductory rate for your first months — in exchange for your honest feedback and permission to share your results with other business owners.",
+    "note": "Only a handful of spots — once they're gone, they're gone.",
+    "cta": "Apply to Be a Founding Client"
+  },
+  "whyUs": {
+    "eyebrow": "Why ScaleUp Media",
+    "title": "We work like partners, not a faceless agency",
+    "subtitle": "Small team, full attention, and results we can actually prove.",
+    "items": [
+      {
+        "title": "Direct personal management",
+        "text": "You talk directly with the person running your campaigns. No account managers, no middlemen."
+      },
+      {
+        "title": "Full transparency",
+        "text": "You see every dollar, every campaign and every report. Nothing hidden, ever."
+      },
+      {
+        "title": "Cross-platform experience",
+        "text": "We run Meta and TikTok ads for businesses across several countries and industries."
+      },
+      {
+        "title": "Built for small & local business",
+        "text": "Realistic budgets, honest advice and plans that make sense for local businesses like yours."
+      }
+    ]
+  },
+  "results": {
+    "eyebrow": "Results",
+    "title": "Businesses that chose ScaleUp Media",
+    "subtitle": "A few numbers from our work — real testimonials are coming soon.",
+    "counters": [
+      {
+        "label": "campaigns launched"
+      },
+      {
+        "label": "industries served"
+      },
+      {
+        "label": "countries served"
+      }
+    ],
+    "cards": [
+      {
+        "quote": "Real testimonial coming soon — this space is reserved for one of our happy clients.",
+        "name": "Client Name",
+        "role": "Business Owner, City"
+      },
+      {
+        "quote": "Real testimonial coming soon — this space is reserved for one of our happy clients.",
+        "name": "Client Name",
+        "role": "Business Owner, City"
+      },
+      {
+        "quote": "Real testimonial coming soon — this space is reserved for one of our happy clients.",
+        "name": "Client Name",
+        "role": "Business Owner, City"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions? We've got answers.",
+    "subtitle": "The things business owners ask us most.",
+    "questions": [
+      {
+        "q": "Do I need to know anything about ads to work with you?",
+        "a": "No — that's the whole point. We handle strategy, setup, creative and optimization. You just run your business and read the reports."
+      },
+      {
+        "q": "What's included in the fee vs. what do I pay separately?",
+        "a": "Our fee covers management, strategy, creative and reporting. The ad budget itself is paid directly to Meta or TikTok — you approve it and the platform invoices you."
+      },
+      {
+        "q": "How long until I see results?",
+        "a": "Most campaigns show meaningful data within 2–3 weeks. Real sales results usually build over 1–2 months as we test and optimize. We'll be honest with you about what to expect from day one."
+      },
+      {
+        "q": "Do you work with businesses in other countries?",
+        "a": "Yes. We serve clients across Europe, the US and the Middle East. Everything is done online, so your location doesn't matter."
+      },
+      {
+        "q": "Can I cancel or pause at any time?",
+        "a": "Yes. No long-term contracts. Pause or cancel whenever you want — you only pay for the time we actually work."
+      },
+      {
+        "q": "Can you guarantee a specific number of customers?",
+        "a": "No — and anyone who promises that isn't being honest. Results depend on your offer, market, pricing and how fast you respond to leads. What we guarantee is a complete system run by professionals, constant testing and optimization, and full transparency on every dollar spent."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's Talk About Your Growth",
+    "subtitle": "Book your free strategy call or send us a message — we reply within 24 hours with honest, no-obligation advice.",
+    "calendlyTitle": "Book your free strategy call",
+    "calendlySubtitle": "Pick a time that works for you — it's free and there's no commitment.",
+    "emailLabel": "Email us",
+    "phoneLabel": "Call us",
+    "socialLabel": "Follow us",
+    "whatsapp": "Chat on WhatsApp",
+    "email": "scaleupmedia.offcial@gmail.com",
+    "phone": "+213 778 60 51 68",
+    "whatsappNumber": "213778605168",
+    "whatsappMessage": "Hello ScaleUp Media, I'd like a free consultation.",
+    "social": {
+      "facebook": "ScaleUp Media on Facebook",
+      "linkedin": "ScaleUp Media on LinkedIn"
+    },
+    "form": {
+      "heading": "Or send us a message",
+      "name": "Full Name",
+      "business": "Business Name",
+      "email": "Email Address",
+      "phone": "Phone (optional)",
+      "location": "Country / City",
+      "message": "Tell us about your business and your goals...",
+      "submit": "Get My Free Consultation",
+      "required": "Please fill in all required fields.",
+      "emailInvalid": "Please enter a valid email address.",
+      "successTitle": "Message sent!",
+      "successText": "Thanks for reaching out. We'll reply within 24 hours.",
+      "sendAnother": "Send another message",
+      "submitError": "Something went wrong. Please try again or contact us directly."
+    }
+  },
+  "footer": {
+    "tagline": "A digital advertising agency helping local businesses grow with Meta & TikTok ads.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "© 2026 ScaleUp Media. All rights reserved.",
+    "serving": "Serving clients in Europe, the USA & the Middle East"
+  },
+  "misc": {
+    "logoAlt": "ScaleUp Media logo",
+    "scrollDown": "Scroll down to explore",
+    "whatsappLabel": "Chat with us on WhatsApp",
+    "backToTop": "Back to top",
+    "skip": "Skip to main content"
+  }
+}
